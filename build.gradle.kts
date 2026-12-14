@@ -40,8 +40,8 @@ dependencies {
     if (findProperty("sodium") == "true") {
         modLocalRuntime("maven.modrinth:sodium:mc1.20.1-0.5.13-fabric")
         modLocalRuntime("maven.modrinth:iris:1.7.6+1.20.1")
-        "localRuntime"("org.antlr:antlr4-runtime:4.13.1")
-        "localRuntime"("io.github.douira:glsl-transformer:2.0.1")
+        "localRuntime"("org.antlr:antlr4-runtime:4.13.2")
+        "localRuntime"("io.github.douira:glsl-transformer:2.0.2")
         "localRuntime"("org.anarres:jcpp:1.4.14")
     }
 
